@@ -10,7 +10,7 @@ Código | Nombre corto | Prioridad
 [**CU-06**](CU-06) | Actualización de clientes | Baja
 [**CU-07**](CU-07) | Registro de ventas y factura | Alta
 [**CU-08**](CU-08) | Consultar ventas | Media
-[**CU-09**](CU-09) | Pagos productos | Alta
+[**CU-09**](https://github.com/Arias2304/Supermark/wiki/%23-CU‐09:-Pagos-productos) | Pagos productos | Alta
 [**CU-10**](CU-10) | Generación recibos | Media
 [**CU-11**](CU-11) | Consulta ventas | Alta
 [**CU-12**](CU-12) | Cupones y descuentos | Media
