@@ -1,3 +1,3 @@
 ### Modelo conceptual
 
-![Supermercado-Página-2](https://github.com/user-attachments/assets/c684aa3d-2667-4468-ac49-2b8d8b11e680)
+![Supermercado-Página-2](![image](https://github.com/user-attachments/assets/f26915ab-ec0b-408f-8360-c9dafd0994d9))
