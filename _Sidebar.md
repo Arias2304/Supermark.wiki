@@ -5,7 +5,7 @@
 ---
 
 # Análisis
-- [Requerimientos](#https://github.com/Arias2304/Supermark/wiki/Analisis#)
+- [Requerimientos](https://github.com/Arias2304/Supermark/wiki/Analisis)
 - [Casos de Uso](#)
 - [Historias de usuario](#)
 
