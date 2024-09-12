@@ -1,5 +1,5 @@
 # Modelo Conceptual
-- [Enunciado del proyecto](#)
+- [Enunciado del proyecto](https://github.com/Arias2304/Supermark/wiki/Modelo-conceptual#enunciado-del-proyecto)
 - [Modelo Conceptual](#)
 
 ---
