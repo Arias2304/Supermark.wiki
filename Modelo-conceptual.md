@@ -17,6 +17,4 @@ Finalmente, Don Juan quiere un control total sobre las operaciones de caja. Nece
 Con este sistema, Don Juan espera reducir el tiempo que dedica a las tareas administrativas, minimizando errores y mejorando la eficiencia de su supermercado. Así, podrá concentrarse en lo que realmente le apasiona: ofrecer un excelente servicio a sus clientes y seguir haciendo crecer su negocio.
 
 
-### Modelo conceptual
 
-![Supermercado-Página-2](https://github.com/user-attachments/assets/c684aa3d-2667-4468-ac49-2b8d8b11e680)
