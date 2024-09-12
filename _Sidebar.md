@@ -6,6 +6,6 @@
 
 # Análisis
 - [Requerimientos](https://github.com/Arias2304/Supermark/wiki/Analisis)
-- [Casos de Uso](#)
+- [Casos de Uso](https://github.com/Arias2304/Supermark/wiki/%23%23-Casos-de-Uso)
 - [Historias de usuario](#)
 
