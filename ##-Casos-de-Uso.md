@@ -12,12 +12,11 @@ Código | Nombre corto | Prioridad
 [**CU-08**](https://github.com/Arias2304/Supermark/wiki/CU%E2%80%9008) | Consultar ventas | Media
 [**CU-09**](https://github.com/Arias2304/Supermark/wiki/CU%E2%80%9009#cu-09-pagos-productos) | Pagar Productos | Alta
 [**CU-10**](https://github.com/Arias2304/Supermark/wiki/CU%E2%80%9010) | Generar recibos | Media
-[**CU-11**](https://github.com/Arias2304/Supermark/wiki/CU%E2%80%9011) | Consultar ventas | Alta
-[**CU-12**](https://github.com/Arias2304/Supermark/wiki/CU%E2%80%9012) | Canjear | Media
-[**CU-13**](https://github.com/Arias2304/Supermark/wiki/CU%E2%80%9013) | Fidelizar | Baja
-[**CU-14**](https://github.com/Arias2304/Supermark/wiki/CU%E2%80%9014) | Proveedores | Alta
-[**CU-15**](https://github.com/Arias2304/Supermark/wiki/CU%E2%80%9015) | Pedir | Alta
-[**CU-16**](https://github.com/Arias2304/Supermark/wiki/CU%E2%80%9016) | Alertar pedidos | Baja
-[**CU-17**](https://github.com/Arias2304/Supermark/wiki/CU%E2%80%9017) | Iniciar | Media
-[**CU-18**](https://github.com/Arias2304/Supermark/wiki/CU%E2%80%9018) | Alertar inicio sesión | Baja
+[**CU-11**](https://github.com/Arias2304/Supermark/wiki/CU%E2%80%9011) | Canjear | Media
+[**CU-12**](https://github.com/Arias2304/Supermark/wiki/CU%E2%80%9012) | Fidelizar | Baja
+[**CU-13**](https://github.com/Arias2304/Supermark/wiki/CU%E2%80%9013) | Proveedores | Alta
+[**CU-14**](https://github.com/Arias2304/Supermark/wiki/CU%E2%80%9014) | Pedir | Alta
+[**CU-15**](https://github.com/Arias2304/Supermark/wiki/CU%E2%80%9015) | Alertar pedidos | Baja
+[**CU-16**](https://github.com/Arias2304/Supermark/wiki/CU%E2%80%9016) | Iniciar | Media
+[**CU-17**](https://github.com/Arias2304/Supermark/wiki/CU%E2%80%9017) | Alertar inicio sesión | Baja
 
