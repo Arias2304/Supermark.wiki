@@ -10,5 +10,5 @@
 
 ---
 # Diseño
-- [Diagramas UML]
+- [Diagramas UML](https://github.com/Arias2304/Supermark/wiki/Diagramas-UML)
 
