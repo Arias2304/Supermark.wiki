@@ -8,4 +8,7 @@
 - [Requerimientos](https://github.com/Arias2304/Supermark/wiki/Analisis)
 - [Casos de Uso](https://github.com/Arias2304/Supermark/wiki/Casos-de-Uso)
 
+---
+# Diseño
+- [Diagramas UML]
 
