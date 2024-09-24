@@ -1,7 +1,7 @@
 
 | Diagramas | Autor|
 |---|---|
-| [Diagramas de clases](https://github.com/Arias2304/Supermark/wiki/Modelo-conceptual#enunciado-del-proyecto) | X |
+| [Diagramas de clases](https://github.com/Arias2304/Supermark/wiki/Diagramas-de-clases) | @yeimi |
 | Diagrama de casos de uso | X |
 | Componentes | X |
 | Despliegue | X |
