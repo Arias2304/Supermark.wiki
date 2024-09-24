@@ -3,7 +3,7 @@
 Código | Nombre corto | Prioridad
 -- | -- | --
 [**CU-01**](https://github.com/Arias2304/Supermark/wiki/CU%E2%80%9001) | Registrar nuevos productos | Alta
-[**CU-02**](https://github.com/Arias2304/Supermark/wiki/CU%E2%80%9002) | Corregir | Media
+[**CU-02**](https://github.com/Arias2304/Supermark/wiki/CU%E2%80%9002) | Corregir lista de inventario| Media
 [**CU-03**](https://github.com/Arias2304/Supermark/wiki/CU%E2%80%9003) | Alertar | Baja
 [**CU-04**](https://github.com/Arias2304/Supermark/wiki/CU%E2%80%9004) | Mover | Alta
 [**CU-05**](https://github.com/Arias2304/Supermark/wiki/CU%E2%80%9005) | Registrar cliente | Baja
