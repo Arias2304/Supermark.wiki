@@ -11,7 +11,7 @@ Código | Nombre corto | Prioridad
 [**CU-07**](https://github.com/Arias2304/Supermark/wiki/CU%E2%80%9007) | Registrar ventas | Alta
 [**CU-08**](https://github.com/Arias2304/Supermark/wiki/CU%E2%80%9008) | Consultar ventas | Media
 [**CU-09**](https://github.com/Arias2304/Supermark/wiki/CU%E2%80%9009#cu-09-pagos-productos) | Pagar productos | Alta
-[**CU-10**](https://github.com/Arias2304/Supermark/wiki/CU%E2%80%9010) | Generar recibos | Media
+[**CU-10**](https://github.com/Arias2304/Supermark/wiki/CU%E2%80%9010) | Generar recibo de pago | Media
 [**CU-11**](https://github.com/Arias2304/Supermark/wiki/CU%E2%80%9011) | Canjear | Media
 [**CU-12**](https://github.com/Arias2304/Supermark/wiki/CU%E2%80%9012) | Fidelizar | Baja
 [**CU-13**](https://github.com/Arias2304/Supermark/wiki/CU%E2%80%9013) | Proveedores | Alta
