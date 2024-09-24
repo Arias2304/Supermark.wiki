@@ -1,1 +1,1 @@
-### Diagrama de casos de uso
+### Diagramas de clases
