@@ -6,7 +6,7 @@ Código | Nombre corto | Prioridad
 [**CU-02**](https://github.com/Arias2304/Supermark/wiki/CU%E2%80%9002) | Corregir lista de inventario| Media
 [**CU-03**](https://github.com/Arias2304/Supermark/wiki/CU%E2%80%9003) | Alertar vencimiento y bajo stock | Baja
 [**CU-04**](https://github.com/Arias2304/Supermark/wiki/CU%E2%80%9004) | Registrar movimientos de inventario | Alta
-[**CU-05**](https://github.com/Arias2304/Supermark/wiki/CU%E2%80%9005) | Registrar cliente | Baja
+[**CU-05**](https://github.com/Arias2304/Supermark/wiki/CU%E2%80%9005) | Registrar clientes | Baja
 [**CU-06**](https://github.com/Arias2304/Supermark/wiki/CU%E2%80%9006) | Corregir Cliente | Baja
 [**CU-07**](https://github.com/Arias2304/Supermark/wiki/CU%E2%80%9007) | Registrar venta | Alta
 [**CU-08**](https://github.com/Arias2304/Supermark/wiki/CU%E2%80%9008) | Consultar ventas | Media
