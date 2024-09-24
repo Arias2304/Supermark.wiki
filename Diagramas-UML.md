@@ -1,7 +1,7 @@
 
 | Diagramas | Autor|
 |---|---|
-| Clases | X |
-| Casos de uso | X |
+| Diagramas de clases | X |
+| Diagrama de casos de uso | X |
 | Componentes | X |
 | Despliegue | X |
