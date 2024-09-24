@@ -15,7 +15,7 @@ Código | Nombre corto | Prioridad
 [**CU-11**](https://github.com/Arias2304/Supermark/wiki/CU%E2%80%9011) | Canjear cupones y descuentos | Media
 [**CU-12**](https://github.com/Arias2304/Supermark/wiki/CU%E2%80%9012) | Fidelizar clientes | Baja
 [**CU-13**](https://github.com/Arias2304/Supermark/wiki/CU%E2%80%9013) | Ingresar proveedores | Alta
-[**CU-14**](https://github.com/Arias2304/Supermark/wiki/CU%E2%80%9014) | Pedir | Alta
+[**CU-14**](https://github.com/Arias2304/Supermark/wiki/CU%E2%80%9014) | Realizar pedidos| Alta
 [**CU-15**](https://github.com/Arias2304/Supermark/wiki/CU%E2%80%9015) | Alertar pedidos | Baja
 [**CU-16**](https://github.com/Arias2304/Supermark/wiki/CU%E2%80%9016) | Iniciar | Media
 [**CU-17**](https://github.com/Arias2304/Supermark/wiki/CU%E2%80%9017) | Alertar inicio sesión | Baja
