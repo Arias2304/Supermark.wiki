@@ -12,3 +12,6 @@
 # Diseño
 - [Diagramas UML](https://github.com/Arias2304/Supermark/wiki/Diagramas-UML)
 
+---
+# Plan de pruebas
+- [Plan de pruebas](https://github.com/Arias2304/Supermark/wiki/Plan-de-pruebas)
