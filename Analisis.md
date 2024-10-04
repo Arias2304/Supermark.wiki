@@ -1,5 +1,5 @@
 ## Requerimientos
-
+En esta sección se presentan los requerimientos del software **Supermark Don Juan**, que detallan las funcionalidades esenciales para gestionar inventarios, clientes y ventas, así como alertas y reportes que optimizan la gestión del supermercado.
 Código | Descripción | Rol | Usuario 
 -- | -- | -- | --
 **RQ-01** | El sistema implementará una sección denominada "Inventarios" donde se podrá realizar el registro de nuevos productos. Para ello, se requerirá la información de nombre, cantidad, fecha de vencimiento, categoría, lote del producto y NIT de proveedor. Esta información se registrará manualmente a través de un formulario en la interfaz gráfica. Para que esta acción sea efectiva, se debe dar clic al botón llamado "Registrar" para que el sistema lo guarde en la base de datos y actualice la lista de inventarios. | Administrador | Don Juan
