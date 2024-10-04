@@ -1,4 +1,4 @@
-
+En esta sección se presentan los casos de uso del software **Supermark Don Juan**, donde se detallan las interacciones entre el usuario administrador y el sistema para gestionar inventarios, procesar ventas y administrar la información de clientes, entre otros. 
 
 Código | Nombre corto | Prioridad
 -- | -- | --
