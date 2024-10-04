@@ -1,3 +1,4 @@
+En esta sección se presentan los diagramas UML del software **Supermark Don Juan**, que ilustran la estructura y el comportamiento del sistema.
 
 | Diagramas | Autor|
 |---|---|
