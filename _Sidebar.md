@@ -15,4 +15,4 @@
 ---
 # Plan de pruebas
 - [Plan de pruebas](https://github.com/Arias2304/Supermark/wiki/Plan-de-pruebas)
-- [Plan de pruebas ejecutadas]()
+- [Plan de pruebas ejecutadas](https://github.com/Arias2304/Supermark/wiki/Plan-de-pruebas-Ejecutadas)
